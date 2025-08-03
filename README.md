@@ -49,25 +49,23 @@ Each action includes colored terminal output for better CLI user experience.
 
 ## 📁 Files and Storage
 
+- `Accounts.bin`  
+  Stores the Accounts information username and password.
+
 - `products.txt`  
   Stores the current product inventory.
-  
-- `customers.txt` *(if implemented)*  
-  Stores registered customer accounts.
 
-- Cart data is handled in-memory during the session.
+- `{Username} + {Current-time}.txt`  
+  Stores the billing information.
 
 ---
 
 ## 🎨 CLI Interface
 
 - The system uses **colored text output** to differentiate:
+  - Login / Signup Portal
   - Admin panel
   - Customer panel
-  - Success/Error messages
-  - Prompts and bill details
-
-Colors are implemented using ANSI escape sequences for Linux/macOS, or `SetConsoleTextAttribute()` for Windows.
 
 ---
 
