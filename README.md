@@ -27,6 +27,7 @@ Admin can manage products stored in `products.txt`:
 - ➕ **Add Product**
 - 📝 **Update Product**
 - ❌ **Remove Product**
+- 🔍 **View Customer's Bills**
 
 The `products.txt` file maintains product inventory, including product names, quantities, and prices.
 
@@ -39,6 +40,7 @@ Customers can manage their cart and generate bills:
 - 🛒 **Add Product to Cart**
 - 🧺 **Update Quantity in Cart** (only if the product is available in inventory)
 - ❌ **Remove Product from Cart**
+- 🔍 **View All Products Available In Inventory**
 - 🧾 **Generate Bill**
   - Displays total cost.
   - Deducts purchased quantity from `products.txt`.
